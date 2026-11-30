@@ -1,0 +1,18 @@
+---
+title: "Homicides de femmes autochtones au Québec"
+output: html_document
+---
+
+## Question de recherche
+
+Quelle est la différence entre les taux d’homicide des femmes autochtones et ceux des femmes non autochtones au Québec entre 2001 et 2014?
+
+## Revue de littérature
+
+Pour faire une revue de littérature complète, j’ai utilisé les outils Sofia et Google Scholar. Au début de ma recherche, je me suis retrouvée avec un très grand nombre de travaux portant sur la violence envers les femmes autochtones. Pour préciser ma recherche, j’ai donc dû ajouter des critères, notamment la période comprise entre 2000 et 2025 ainsi que le lieu, le Québec. Par la suite, j’ai dû faire la lecture de quelques articles pour choisir ceux qui me seraient les plus utiles. J’ai fait le tri et retenu trois articles qui font référence à ma question de recherche et qui pourront m’aider à y répondre.
+
+Le premier est celui de Miladinovic et Mulligan (2015), qui présentent des données quantitatives sur les homicides au Canada. Pour le Québec, leur étude permet de comparer les taux d’homicide des femmes autochtones et non autochtones pour l’ensemble de la période de 2001 à 2014.
+
+En deuxième lieu, nous avons Flynn et al. (2013), qui s’intéressent à la violence conjugale envers les femmes autochtones en milieu urbain au Québec. Leur étude montre l’importance de services d’aide adaptés aux réalités culturelles et de réseaux d’entraide. Cet article ne compare pas les taux d’homicide, mais il permet de mieux comprendre certains obstacles à la demande d’aide.
+
+Finalement, il y a l’article de Flores et Román Alfaro (2023), qui examine les réponses policières à la violence envers les femmes et les filles autochtones au Canada. Les auteurs montrent, à partir d’entrevues et de témoignages, que des stéréotypes et l’indifférence peuvent contribuer à minimiser cette violence. Avec cette étude, je peux explorer le rôle des institutions dans la violence envers les femmes autochtones.
