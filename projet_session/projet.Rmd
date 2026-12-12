@@ -1,18 +1,165 @@
 ---
-title: "Homicides de femmes autochtones au Québec"
+title: "La violence envers les femmes autochtones au Canada"
 output: html_document
 ---
+<style>
+body {
+  font-family: Arial, sans-serif;
+  color: #2c2c2b;
+  background-color: #ffffff;
+}
+
+.main-container {
+  max-width: 850px;
+  padding: 20px 28px 50px;
+}
+
+h1.title {
+  color: #24475a;
+  font-size: 2.3em;
+  line-height: 1.2;
+  margin-bottom: 35px;
+}
+
+h2 {
+  color: #24475a;
+  border-bottom: 1px solid #d9e4e8;
+  padding-bottom: 10px;
+  margin-top: 40px;
+}
+
+p {
+  text-align: justify;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+a {
+  color: #245b80;
+}
+</style>
 
 ## Question de recherche
 
-Quelle est la différence entre les taux d’homicide des femmes autochtones et ceux des femmes non autochtones au Québec entre 2001 et 2014?
 
-## Revue de littérature
+Qu’est-ce qui explique la surreprésentation des femmes autochtones parmi les victimes de violence au Canada?
 
-Pour faire une revue de littérature complète, j’ai utilisé les outils Sofia et Google Scholar. Au début de ma recherche, je me suis retrouvée avec un très grand nombre de travaux portant sur la violence envers les femmes autochtones. Pour préciser ma recherche, j’ai donc dû ajouter des critères, notamment la période comprise entre 2000 et 2025 ainsi que le lieu, le Québec. Par la suite, j’ai dû faire la lecture de quelques articles pour choisir ceux qui me seraient les plus utiles. J’ai fait le tri et retenu trois articles qui font référence à ma question de recherche et qui pourront m’aider à y répondre.
 
-Le premier est celui de Miladinovic et Mulligan (2015), qui présentent des données quantitatives sur les homicides au Canada. Pour le Québec, leur étude permet de comparer les taux d’homicide des femmes autochtones et non autochtones pour l’ensemble de la période de 2001 à 2014.
+## Hypothèse
 
-En deuxième lieu, nous avons Flynn et al. (2013), qui s’intéressent à la violence conjugale envers les femmes autochtones en milieu urbain au Québec. Leur étude montre l’importance de services d’aide adaptés aux réalités culturelles et de réseaux d’entraide. Cet article ne compare pas les taux d’homicide, mais il permet de mieux comprendre certains obstacles à la demande d’aide.
+La surreprésentation des femmes autochtones parmi les victimes de violence au Canada pourrait s’expliquer par l’interdépendance de plusieurs facteurs, comme le colonialisme, la marginalisation économique et sociale ainsi que le racisme et le sexisme systémiques qui se manifestent, entre autres, dans les réponses institutionnelles. 
 
-Finalement, il y a l’article de Flores et Román Alfaro (2023), qui examine les réponses policières à la violence envers les femmes et les filles autochtones au Canada. Les auteurs montrent, à partir d’entrevues et de témoignages, que des stéréotypes et l’indifférence peuvent contribuer à minimiser cette violence. Avec cette étude, je peux explorer le rôle des institutions dans la violence envers les femmes autochtones.
+## Texte de recherche
+
+Alors que l’année 2026 n’est pas encore terminée, 22 femmes ont déjà été victimes d’homicide au Québec (Coalition féministe contre la violence envers les femmes, 2026). Parmi ces victimes, trois sont autochtones. Ces chiffres témoignent de la persistance de la violence envers les femmes au Québec et soulèvent des questionnements quant aux inégalités auxquelles les femmes autochtones sont confrontées. Cependant, ce problème ne se limite pas à la province de Québec, il s’inscrit dans un contexte plus large de violence envers les femmes autochtones au Canada. En effet, comme le montre le graphique « Violence déclarée selon l’identité autochtone », 62,7 % des femmes autochtones âgées de 15 ans et plus ont été victimes de violence physique ou sexuelle contre 44,7 % des femmes non autochtones de la même catégorie d’âge. Ce court projet tentera d’expliquer cette surreprésentation des femmes autochtones parmi les victimes de violence au Canada. Concrètement, cette surreprésentation pourrait s’expliquer par l’interdépendance de plusieurs facteurs, comme le colonialisme, la marginalisation économique et sociale ainsi que le racisme et le sexisme systémique, qui se manifestent, entre autres, dans les réponses institutionnelles. 
+
+L’un des facteurs les plus souvent mentionnés est le colonialisme, un système très large de domination et de contrôle qui a été imposé aux peuples autochtones par l’intermédiaire de plusieurs politiques d’assimilation. Plusieurs auteurs mentionnent de différentes manifestations du colonialisme à travers le temps. À partir de leurs travaux, il est possible de regrouper ces manifestations en cinq grandes catégories. La première catégorie concerne les traumatismes historiques et intergénérationnels (Heidinger, 2022; Bureau du Conseil privé canadien, 2019; Conroy, 2021). Ces traumatismes découlent notamment des politiques et des violences coloniales dont les effets se prolongent à travers les générations. Par exemple, l’Enquête nationale sur les femmes et les filles autochtones disparues et assassinées (2019) souligne que les traumatismes liés aux pensionnats peuvent être associés à une normalisation de la violence au sein des familles, d’une génération à l’autre. La persistance de ces traumatismes à travers les générations constitue ainsi l’un des facteurs pouvant contribuer à la surreprésentation des femmes autochtones parmi les victimes de violence au Canada.
+
+La deuxième catégorie concerne la marginalisation sociale et économique. Celle-ci englobe plusieurs difficultés, notamment la pauvreté ainsi que les obstacles à l’accès au logement et aux services, qui peuvent compromettre la sécurité des femmes autochtones (Bureau du Conseil privé Canadien, 2019; Heidinger, 2022; Garcia-Del Moral, 2025). Dans le deuxième graphique, intitulé Violence déclarée et expérience d’itinérance, le constat est clair, un écart de 30,8 points de pourcentage sépare les femmes autochtones ayant vécu de la violence en situation d’itinérance de celles ayant vécu de la violence sans avoir connu cette forme de marginalisation sociale. En effet, la précarité économique et résidentielle peut accentuer la vulnérabilité des femmes autochtones à la violence, notamment en limitant leur capacité à quitter un environnement violent ou à accéder aux ressources nécessaires pour assurer leur sécurité.
+
+La troisième catégorie renvoie au maintien du statu quo institutionnel. Ce maintien peut prendre plusieurs formes, notamment l’inaction et les défaillances de l’État. Les institutions peuvent donc maintenir des pratiques inadéquates ou même tarder à agir face à la violence. Dans certains cas, les femmes autochtones sont même exposées à des violences infligées par des représentants de l’État. Plusieurs familles de femmes autochtones ont rapporté que leurs préoccupations avaient parfois été ignorées ou mises de côté lorsqu’elles s’adressaient aux autorités compétentes. Le refus d’enquêter sur la disparition de l’un de leurs proches constitue un exemple concret des défaillances institutionnelles (Bureau du Conseil privé Canadien, 2019; Flores et Alfaro, 2023; Garcia-Del Moral, 2025). Ces défaillances institutionnelles peuvent non seulement contribuer à la perpétuation de la violence envers les femmes autochtones, mais également alimenter leur méfiance envers les institutions et les décourager de dénoncer les violences dont elles sont victimes.
+
+La quatrième catégorie met en lumière la non-reconnaissance de l’expertise et de la capacité d’agir des femmes et filles autochtones. En effet, les solutions et les connaissances des femmes issues de communautés autochtones ne sont pas suffisamment reconnues ou prises en compte. À titre d’exemple, on peut mentionner les programmes mis en place par les gouvernements pour prévenir la violence contre les femmes dans les communautés autochtones, sans consulter les femmes concernées ni tenir compte des solutions qu’elles proposent (Bureau du Conseil privé Canadien, 2019). Cette absence de reconnaissance peut ainsi limiter l’efficacité des mesures de prévention de la violence, puisque celles-ci risquent de ne pas être adaptées aux réalités et aux besoins des femmes autochtones.
+
+Finalement, la cinquième catégorie porte sur les politiques patriarcales issues de la colonisation. Jusqu’en 1985, une femme des Premières Nations perdait son statut d’« Indienne », selon la Loi sur les Indiens, si elle épousait un homme qui n’avait pas ce statut. À l’inverse, un homme qui épousait une femme ne possédant pas ce statut conservait le sien. En outre, dans les pensionnats, on imposait aux communautés un enseignement fortement patriarcal, qui dévalorisait les femmes et favorisait l’homophobie (Bureau du Conseil privé Canadien, 2019). Ces politiques coloniales ont ainsi contribué à renforcer les inégalités entre les hommes et les femmes autochtones, dont les conséquences peuvent encore se manifester aujourd’hui dans les rapports de pouvoir et les différentes formes de violence envers les femmes autochtones.
+Le colonialisme prend plusieurs formes et demeure présent dans la société actuelle. Ces différents facteurs influencent considérablement les conditions de vie et la sécurité des femmes autochtones au quotidien. Cependant, il serait réducteur d’attribuer l’entière responsabilité de ces violences aux générations précédentes ayant instauré ces pratiques. La société contemporaine continue de perpétuer cette domination, notamment à travers le caractère genré de la violence. De plus, de nombreux stéréotypes racistes et sexistes alimentent les comportements violents envers les femmes autochtones (ONWA, 2024; Bureau du Conseil privé Canadien, 2019; Flores et Alfaro, 2023; Garcia-Del Moral, 2025). Ces comportements sont renforcés par la normalisation de la violence contre les femmes autochtones, puisque, dans plusieurs cas, leurs expériences de violence sont banalisées, minimisées ou considérées comme moins urgentes (ONWA, 2024; Bureau du Conseil privé Canadien, 2019). 
+
+En conclusion, la surreprésentation des femmes autochtones parmi les victimes de violence au Canada est le fruit de l’interaction entre plusieurs facteurs, notamment le colonialisme, la marginalisation sociale et économique ainsi que le racisme et le sexisme systémiques. En effet, comme nous l’avons vu, les femmes autochtones peuvent être davantage exposées à la violence lorsqu’elles sont confrontées non pas à un seul, mais à plusieurs de ces facteurs simultanément. Dans le but de lutter contre ces violences, nous nous devons de nous attaquer aux racines du problème, mais également de reconnaître l’expertise des femmes autochtones et de prendre en considération les solutions qu’elles-mêmes proposent.
+
+```{r importer-donnees, echo=FALSE}
+donnees_identite <- read.csv("data/violence_identite_2018.csv")
+donnees_itinerance <- read.csv("data/violence_itinerance_2018.csv")
+```
+### Résultats et discussion
+
+## Violence déclarée selon l’identité autochtone
+```{r graphique-identite, echo=FALSE, fig.width=8, fig.height=4}
+library(ggplot2)
+
+ggplot(donnees_identite, aes(x = identite, y = pourcentage)) +
+  geom_col(fill = "steelblue") +
+  geom_text(aes(label = paste0(pourcentage, " %")), vjust = -0.5) +
+  ylim(0, 100) +
+  labs(
+    title = "Violence physique ou sexuelle déclarée",
+    subtitle = "Depuis l’âge de 15 ans, Canada, enquête de 2018",
+    x = NULL,
+    y = "Proportion de femmes (%)",
+    caption = "Source : Statistique Canada, ESEPP de 2018, tableau 1A"
+  ) +
+  theme_minimal()
+```
+```{r ecart-identite, include=FALSE}
+donnees_identite$pourcentage[donnees_identite$identite == "Femmes autochtones"] -
+  donnees_identite$pourcentage[donnees_identite$identite == "Femmes non autochtones"]
+```
+
+## Violence déclarée et expérience d’itinérance
+```{r graphique-itinerance, echo=FALSE, fig.width=8, fig.height=4}
+ggplot(donnees_itinerance, aes(x = itinerance, y = pourcentage)) +
+  geom_col(fill = "steelblue") +
+  geom_text(aes(label = paste0(pourcentage, " %")), vjust = -0.5) +
+  scale_x_discrete(labels = c(
+    "Oui" = "Oui",
+    "Non" = "Non"
+  )) +
+  ylim(0, 100) +
+  labs(
+    title = "Violence déclarée et expérience d’itinérance",
+    subtitle = "Femmes autochtones, violence depuis 15 ans, enquête de 2018",
+    x = "A déjà vécu une situation d’itinérance",
+    y = "Proportion ayant subi de la violence (%)",
+    caption = "Source : Statistique Canada, ESEPP de 2018, tableau 6"
+  ) +
+  theme_minimal()
+```
+
+```{r ecart-itinerance, include=FALSE}
+donnees_itinerance$pourcentage[donnees_itinerance$itinerance == "Oui"] -
+  donnees_itinerance$pourcentage[donnees_itinerance$itinerance == "Non"]
+```
+
+<style>
+li {
+  text-align: justify;
+  line-height: 1.7;
+}
+</style>
+
+
+## Ma démarche et les outils utilisés
+
+### Question de recherche et hypothèse
+
+Dans le cadre du projet final du cours Outils numériques en sciences sociales, j’ai décidé de travailler sur la question de recherche suivante : Qu’est-ce qui explique la surreprésentation des femmes autochtones parmi les victimes de violence au Canada?
+Par la suite, afin de formuler une hypothèse en lien avec ma question de recherche, j’ai effectué une brève revue de littérature. De manière à trouver de la théorie sur le sujet, j’ai utilisé principalement deux outils, la bibliothèque en ligne de l’Université Laval - Sofia et Google scholar. L’outil Sofia est facile d’accès et il suffit d’écrire quelques mots clés en lien avec la recherche pour être capable de trouver des sources utiles. J’ai fait le même processus en ce qui concerne Google Scholar. De plus, dans l’intérêt d’enregistrer et de classer mes sources, j’ai utilisé l’outil Zotero. Étant donné que j’avais déjà téléchargé l’application sur mon ordinateur, je n’avais qu’à enregistrer ma source à partir de l’extension Zotero que j’ai ajoutée dans mon navigateur. En utilisant Zotero, j’économise du temps puisque ma bibliographie se fait automatiquement. 
+
+### Collecte de données
+
+Lors de ma collecte de données, j’ai principalement utilisé des données extraites du Web, notamment celles de Statistique Canada, dans son enquête sur la sécurité dans les espaces publics et privés. J’ai retrouvé le tableau à l’intérieur du Juristat de Loanna Heidinger (2022). Je me suis servi seulement des données « Total de la violence subie depuis l’âge de 15 ans » pour les femmes autochtones et non autochtones. À partir de ces données, j’ai été capable de déduire que les femmes autochtones étaient plus souvent victimes de violence que celles non autochtones. J’ai procédé de la même façon pour la violence déclarée chez les femmes autochtones en situation d’itinérance et celles qui n’ont jamais été dans cette situation. 
+
+### Analyse et visualisation des données
+
+Pour analyser et visualiser mes données, j’ai utilisé R dans Positron. J’ai d’abord créé deux fichiers CSV directement dans l’application en mettant en lignes et en colonnes les données sélectionnées dans les tableaux de Statistique Canada. J’ai ensuite importé ces fichiers en langage de programmation R et créé deux graphiques à l’aide du package Ggplot2 afin de comparer les proportions de violence déclarée. En outre, j’ai utilisé Notion AI pour m’assurer de les visualiser de la bonne façon. Finalement, j’ai calculé les écarts en pourcentage entre les groupes. 
+
+### Discussion
+
+Dans le cadre de ce projet, j’ai utilisé le langage de programmation R dans Positron pour analyser les données et visualiser mes graphiques. J’ai choisi de les représenter de cette façon pour montrer l’écart entre les groupes de données. L’utilisation de R est gratuite et, comme nous l’avons vu en classe, sa communauté d’utilisateurs en sciences sociales est très grande. Ce qu’il est aussi important de mentionner est que cet outil favorise la réplicabilité et la transparence. De plus, les données que j’ai placées dans un dossier CVS ont été facilement importées dans R, ce qui montre l’excellente flexibilité de ce langage de programmation. 
+Pendant mon projet, j’ai aussi utilisé un outil de gestion de projet, l’application Notion. Avec l’aide de son IA, j’ai créé un kanban de ce que j’avais à faire du début à la fin du projet pour organiser ma recherche. En ce qui concerne l’utilisation de Notion, pour avoir accès à l’IA, un montant d’argent est requis, mais son usage de départ se fait très bien gratuitement. De plus, Notion à une grande communauté d’utilisateurs et sa popularité est élevée en sciences sociales. Il est également très flexible, très transparent et il a une excellente compatibilité avec les autres outils. 
+Finalement, l’emploi d’outils comme Zotero, Sofia et Google scholar est tout autant utile et populaire dans notre champ. Ces logiciels sont gratuits et répondent très bien aux autres critères d’évaluation. Sans oublier, GitHub, l’outil qui me permettra de publier mes résultats pour que quelqu’un d’autre puisse reproduire mon travail. Tout ce que j’ai utilisé pour construire mon projet reste à l’intérieur des critères de sélection déterminés dans le cours. 
+
+## Références
+
+Coalition féministe contre la violence envers les femmes. (2026). *Mur des femmages*. Consulté le 7 décembre 2026, sur https://www.coalitionfeministe.org/mur-des-femmages/ 
+
+Conroy, S. (2021). *La violence familiale au Canada : un profil statistique, 2019*. Statistique Canada. https://www150.statcan.gc.ca/n1/pub/85-002-x/2021001/article/00001-fra.pdf
+
+Enquête nationale sur les femmes et les filles autochtones disparues et assassinées. (2019). *Réclamer notre pouvoir et notre place : le sommaire du rapport final*. https://www.mmiwg-ffada.ca/wp-content/uploads/2019/06/Le-sommaire.pdf
+
+Flores, J., & Román Alfaro, A. (2023). Building the settler colonial order: Police (in)actions in response to violence against Indigenous women in “Canada”. *Gender & Society, 37*(3), 391–412. https://doi.org/10.1177/08912432231171171
+
+García-Del Moral, P. (2025). State complicity: Settler colonialism, multisided violence, and missing and murdered Indigenous women and girls in Canada. *Social Politics: International Studies in Gender, State & Society, 32*(3), 560–583. https://doi.org/10.1093/sp/jxae013
+
+Heidinger, L. (2022). *La victimisation avec violence et les perceptions à l’égard de la sécurité : expériences des femmes des Premières Nations, métisses et inuites au Canada*. Statistique Canada. https://www150.statcan.gc.ca/n1/pub/85-002-x/2022001/article/00004-fra.htm
+
+Ontario Native Women’s Association. (2024). *Les expériences des femmes autochtones en matière de violence sexiste* [Mémoire présenté au Comité permanent de la condition féminine de la Chambre des communes]. https://www.ourcommons.ca/Content/Committee/441/FEWO/Brief/BR13457800/br-external/OntarioNativeWomensAssociation-067-241121-034-f.pdf
